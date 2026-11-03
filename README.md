@@ -11,10 +11,41 @@
 ## 🧑‍💻 About Me
 
 - 💼 Full Stack Developer at **Archery Technocrats Pvt Ltd (ATPL)**
-- 🌐 Building modern web applications and scalable backend systems
-- ⚡ Working primarily with **React, TypeScript, Node.js and PostgreSQL**
-- 🧩 Interested in SaaS products, developer tools, automation and system architecture
-- 🚀 Passionate about building practical solutions to real-world problems
+- ⚡ Building modern web applications, SaaS products & developer tools
+- 🚀 Turning ideas into practical software solutions
+- 🧩 Exploring automation, system design & emerging technologies
+
+---
+
+## 🏷️ Perfect Labeler
+
+<p align="center">
+  <i>A smarter way to design, manage and print thermal labels.</i>
+</p>
+
+<p align="center">
+  <a href="https://perfectlabeler.atplgroup.org/" target="_blank">
+    <img src="https://img.shields.io/badge/PERFECT%20LABELER-LIVE%20PRODUCT-4169E1?style=for-the-badge&logo=vercel&logoColor=white" alt="Perfect Labeler"/>
+  </a>
+</p>
+
+<p align="center">
+  <b>Core Developer Contribution · ATPL Company Product</b>
+</p>
+
+A multi-tenant SaaS platform built to streamline industrial label design and printing workflows.
+
+<p align="center">
+  🎨 Label Designer & Templates &nbsp; • &nbsp; 🖨️ Thermal Printing
+  <br/>
+  📊 Dynamic Data Integration &nbsp; • &nbsp; 🔐 Multi-Tenant Architecture
+  <br/>
+  📦 Barcode & QR Generation &nbsp; • &nbsp; ☁️ Cloud + Local Connector
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,postgres,supabase" alt="Perfect Labeler Technologies"/>
+</p>
 
 ---
 
@@ -32,10 +63,13 @@
 
 ### 🏆 DevTrace AI
 
-**Best Local-First Submission — PowerSync AI Hackathon 2026**
-
-- ✨ Recognized for Best Local-First Submission
-- 💰 Awarded **$500 Prize Money**
+<p align="center">
+  <b>Best Local-First Submission</b>
+  <br/>
+  PowerSync AI Hackathon 2026
+  <br/>
+  💰 Awarded $500 Prize Money
+</p>
 
 <p align="center">
   <a href="https://github.com/JexanJoel/Devtrace-AI" target="_blank">
@@ -48,98 +82,55 @@
 
 ---
 
-## 💼 Work Experience
-
-### 🏢 Archery Technocrats Pvt Ltd (ATPL)
-
-**Full Stack Developer** · 📍 Chennai · 🟢 Present
-
-Working on production-grade applications, SaaS platforms, backend services and database-driven solutions.
-
-**Primary Tech Stack**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,postgres" alt="Primary Tech Stack"/>
-</p>
-
-**Areas of Contribution**
-
-- Full-stack application development using React and TypeScript
-- Backend development and REST API integration using Node.js
-- PostgreSQL database design and management
-- Supabase authentication, storage and database integration
-- Multi-tenant SaaS architecture
-- API testing, debugging and performance optimization
-- Production deployment and application maintenance
-
-### 🚀 Core Product Contribution — Perfect Labeler
-
-**Company Product | ATPL**
-
-Contributing as a **Core Developer** to Perfect Labeler, a multi-tenant SaaS platform for thermal label design, management and printing.
-
-🔗 **Live Product:** https://perfectlabeler.atplgroup.org/
-
-**Key Product Capabilities**
-
-- 🎨 Custom thermal label design and template management
-- 🏢 Multi-tenant architecture and role-based access control
-- 🔗 Dynamic data integration and database connectivity
-- 📊 CSV, Excel and SQL data support
-- 📦 Barcode, QR code and DataMatrix generation
-- 🖨️ Thermal printer integration and printing workflows
-- ☁️ Cloud-based application with a local printing connector
-- 🔐 Authentication, permissions and tenant-level data isolation
-
-**Technology Stack**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,postgres,supabase,vite" alt="Perfect Labeler Tech Stack"/>
-</p>
-
----
-
 ## 🚀 Personal Projects
 
 ### 🔑 ApiVault
 
-<p align="center"><i>Manage APIs, test endpoints, and organize collections.</i></p>
-
 <p align="center">
+  <i>Manage APIs, test endpoints, and organize collections.</i>
+  <br/><br/>
   <a href="https://api-vault-phi.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/ApiVault-API%20Management-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="ApiVault"/>
   </a>
 </p>
 
-API Collections • Request Testing • Environment Support • Authentication Management • Developer Workspace
-
----
+<p align="center">
+  API Collections • Request Testing • Environment Support
+  <br/>
+  Authentication Management • Developer Workspace
+</p>
 
 ### 🟢 PingPilot
 
-<p align="center"><i>Never let your server sleep.</i></p>
-
 <p align="center">
+  <i>Never let your server sleep.</i>
+  <br/><br/>
   <a href="https://pingpilot-ai.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/PingPilot-Keep%20Servers%20Warm-00c853?style=for-the-badge&logo=vercel&logoColor=white" alt="PingPilot"/>
   </a>
 </p>
 
-Auto-ping your Render · Railway · Fly.io · Supabase servers · Email Alerts · Uptime Analytics
-
----
+<p align="center">
+  Auto-ping Render · Railway · Fly.io · Supabase
+  <br/>
+  Email Alerts • Uptime Analytics
+</p>
 
 ### 🔐 EnvVault
 
-<p align="center"><i>Your secrets, always encrypted.</i></p>
-
 <p align="center">
+  <i>Your secrets, always encrypted.</i>
+  <br/><br/>
   <a href="https://env-vault-ai.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/EnvVault-Secure%20Your%20Secrets-4169E1?style=for-the-badge&logo=vercel&logoColor=white" alt="EnvVault"/>
   </a>
 </p>
 
-AES-256 Encrypted Environment Manager · Team Permissions · Audit Logs · Development · Staging · Production
+<p align="center">
+  AES-256 Encrypted Environment Manager
+  <br/>
+  Team Permissions • Audit Logs • Development · Staging · Production
+</p>
 
 ---
 
@@ -160,80 +151,60 @@ AES-256 Encrypted Environment Manager · Team Permissions · Audit Logs · Devel
 
 ---
 
-## 🧠 LeetCode — Problem Solving
+## 🧠 LeetCode · Problem Solving
 
 <p align="center">
   <a href="https://leetcode.com/u/jexanjoel/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-Active%20Problem%20Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
   </a>
+  <br/>
+  DSA Practice • Algorithms • Logical Thinking
 </p>
-
-DSA Practice • Algorithms • Logical Thinking
 
 ---
 
-## 🧪 Kaggle — Data Science & ML
+## 🧪 Kaggle · Data Science & ML
 
 <p align="center">
   <a href="https://www.kaggle.com/jexanjoel" target="_blank">
     <img src="https://img.shields.io/badge/Kaggle-Active%20Learning-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
   </a>
+  <br/>
+  Datasets • Notebooks • ML Experiments • Problem Solving
 </p>
-
-Datasets • Notebooks • ML Experiments • Problem Solving
 
 ---
 
-## 🛍 Gumroad — Developer Tools
+## 🛍 Gumroad · Developer Tools
 
 <p align="center">
   <a href="https://jexanjoel.gumroad.com/" target="_blank">
     <img src="https://img.shields.io/badge/Gumroad-Developer%20Tools-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black" alt="Gumroad"/>
   </a>
+  <br/>
+  Offline Tools • Debugging Utilities • Web Extensions
 </p>
-
-⚡ Built for Developers, Students & Creators
-
-Offline Tools • Debugging Utilities • Web Extensions
 
 ---
 
-## 🎯 Fiverr — Digital Services
+## 🎯 Fiverr · Digital Services
 
 <p align="center">
   <a href="https://www.fiverr.com/jexan_joel/" target="_blank">
     <img src="https://img.shields.io/badge/Fiverr-Web%20Development-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"/>
   </a>
+  <br/>
+  Full-Stack Web Apps • Frontend & Backend
+  <br/>
+  Bug Fixing • Performance Optimization • Clean Refactoring
 </p>
-
-Full-Stack Web Apps • Frontend & Backend • Bug Fixing • Performance Optimization • Clean Refactoring
 
 ---
 
-## 🛠 Tech Stack
-
-**Frontend Development**
+## 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,angular,vite" alt="Frontend Technologies"/>
-</p>
-
-**Backend Development**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php" alt="Backend Technologies"/>
-</p>
-
-**Databases & Backend Services**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase" alt="Databases"/>
-</p>
-
-**Developer Tools**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Developer Tools"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,angular,vite,nodejs,express,php,postgres,mongodb,mysql,supabase,git,github,vscode,postman" alt="Tech Stack"/>
 </p>
 
 ---
@@ -264,6 +235,24 @@ Full-Stack Web Apps • Frontend & Backend • Bug Fixing • Performance Optimi
   <a href="https://wa.me/916369668139" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
   </a>
+</p>
+
+---
+
+## 💼 Work Experience
+
+<p align="center">
+  <b>🏢 Archery Technocrats Pvt Ltd (ATPL)</b>
+  <br/>
+  Full Stack Developer · Chennai, India
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Current%20Role-Full%20Stack%20Developer-0e75b6?style=flat-square" alt="Current Role"/>
+</p>
+
+<p align="center">
+  React · TypeScript · Node.js · PostgreSQL
+  <br/>
+  Building production applications and contributing to enterprise SaaS products.
 </p>
 
 ---
