@@ -27,47 +27,9 @@
   </a>
 </p>
 
-```mermaid
-%%{init: {"flowchart": {"curve": "basis", "nodeSpacing": 14, "rankSpacing": 36, "padding": 6, "subGraphTitleMargin": {"top": 6, "bottom": 6}}, "themeVariables": {"fontSize": "15px"}}}%%
-flowchart TB
-  subgraph CLOUD["☁️  CLOUD PLATFORM"]
-    direction TB
-    D["🎨 Designer<br/>Drag & drop"]
-    S[("🗄️ Data<br/>SQL · Excel")]
-    A["🔌 REST&nbsp;API<br/>Webhooks"]
-    R["⚙️ Render&nbsp;Engine<br/>ZPL · TSPL · PDF<br/>Barcodes · RFID"]
-    Q["📥 Print&nbsp;Queue<br/>Retries · Cron"]
-    D --> R
-    S --> R
-    A --> R
-    R --> Q
-  end
-
-  subgraph FLOOR["🏭  SHOP FLOOR"]
-    direction TB
-    C["🖥️ Connector&nbsp;Agent<br/>Windows .exe"]
-    U["🖨️ USB"]
-    L["🖨️ LAN"]
-    C --> U
-    C --> L
-  end
-
-  CLOUD ==>|"WebSocket"| FLOOR
-
-  classDef inp fill:#5b21b6,stroke:#a78bfa,color:#fff,stroke-width:2px
-  classDef core fill:#15803d,stroke:#4ade80,color:#fff,stroke-width:2px
-  classDef queue fill:#a16207,stroke:#facc15,color:#fff,stroke-width:2px
-  classDef agent fill:#be185d,stroke:#f472b6,color:#fff,stroke-width:2px
-  classDef out fill:#334155,stroke:#94a3b8,color:#fff,stroke-width:2px
-  class D,S,A inp
-  class R core
-  class Q queue
-  class C agent
-  class U,L out
-  style CLOUD fill:transparent,stroke:#8b949e,stroke-dasharray:6 4,color:#8b949e
-  style FLOOR fill:transparent,stroke:#8b949e,stroke-dasharray:6 4,color:#8b949e
-  linkStyle default stroke:#8b949e,stroke-width:2px
-```
+<p align="center">
+  <img src="assets/perfect-labeller-architecture.svg" width="480" alt="Perfect Labeller architecture: Designer, Data and REST API feed the Render Engine and Print Queue in the cloud, which connects over WebSocket to the Connector Agent on the shop floor, printing over USB or LAN"/>
+</p>
 
 ---
 
