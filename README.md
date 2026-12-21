@@ -28,7 +28,7 @@
 </p>
 
 ```mermaid
-%%{init: {"flowchart": {"curve": "basis", "nodeSpacing": 36, "rankSpacing": 44, "padding": 14}, "themeVariables": {"fontSize": "15px"}}}%%
+%%{init: {"flowchart": {"curve": "basis", "nodeSpacing": 14, "rankSpacing": 36, "padding": 6, "subGraphTitleMargin": {"top": 6, "bottom": 6}}, "themeVariables": {"fontSize": "15px"}}}%%
 flowchart TB
   subgraph CLOUD["☁️  CLOUD PLATFORM"]
     direction TB
