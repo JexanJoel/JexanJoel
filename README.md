@@ -23,43 +23,50 @@
 
 <p align="center">
   <a href="https://perfectlabeler.atplgroup.org" target="_blank">
-    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Open%20Perfect%20Labeller-perfectlabeler.atplgroup.org-22c55e?style=for-the-badge" alt="Perfect Labeller"/>
+    <img src="https://img.shields.io/badge/Perfect%20Labeler-perfectlabeler.atplgroup.org-22c55e?style=for-the-badge" alt="Perfect Labeler"/>
   </a>
 </p>
 
 ```mermaid
+%%{init: {"flowchart": {"curve": "basis", "nodeSpacing": 36, "rankSpacing": 44, "padding": 14}, "themeVariables": {"fontSize": "15px"}}}%%
 flowchart TB
-  subgraph CLOUD["☁️ Cloud Platform"]
-    D["🎨 Designer"]
-    S[("🗄️ Data<br/>SQL · Excel")]
-    A["🔌 REST API"]
-    R["⚙️ Render Engine<br/>ZPL · TSPL · PDF · RFID"]
-    Q["📥 Print Queue<br/>Retries · Cron"]
-  end
-  subgraph FLOOR["🏭 Shop Floor"]
-    C["🖥️ Connector Agent"]
-    U["🖨️ USB"]
-    L["🖨️ LAN"]
+  subgraph CLOUD["☁️  CLOUD PLATFORM"]
+    direction TB
+    D["🎨 <b>Designer</b><br/>Drag & drop"]
+    S[("🗄️ <b>Data</b><br/>SQL · Excel")]
+    A["🔌 <b>REST API</b><br/>Webhooks"]
+    R["⚙️ <b>Render Engine</b><br/>ZPL · TSPL · PDF<br/>Barcodes · RFID"]
+    Q["📥 <b>Print Queue</b><br/>Retries · Cron"]
+    D --> R
+    S --> R
+    A --> R
+    R --> Q
   end
 
-  D --> R
-  S --> R
-  A --> R
-  R --> Q
-  Q ==>|WebSocket| C
-  C --> U
-  C --> L
+  subgraph FLOOR["🏭  SHOP FLOOR"]
+    direction TB
+    C["🖥️ <b>Connector Agent</b><br/>Windows .exe"]
+    U["🖨️ <b>USB</b>"]
+    L["🖨️ <b>LAN</b><br/>TCP 9100"]
+    C --> U
+    C --> L
+  end
 
-  classDef inp fill:#4c1d95,stroke:#a78bfa,color:#fff
-  classDef core fill:#14532d,stroke:#22c55e,color:#fff
-  classDef queue fill:#713f12,stroke:#eab308,color:#fff
-  classDef agent fill:#831843,stroke:#ec4899,color:#fff
-  classDef out fill:#1e293b,stroke:#94a3b8,color:#fff
+  CLOUD ==>|"WebSocket"| FLOOR
+
+  classDef inp fill:#5b21b6,stroke:#a78bfa,color:#fff,stroke-width:2px
+  classDef core fill:#15803d,stroke:#4ade80,color:#fff,stroke-width:2px
+  classDef queue fill:#a16207,stroke:#facc15,color:#fff,stroke-width:2px
+  classDef agent fill:#be185d,stroke:#f472b6,color:#fff,stroke-width:2px
+  classDef out fill:#334155,stroke:#94a3b8,color:#fff,stroke-width:2px
   class D,S,A inp
   class R core
   class Q queue
   class C agent
   class U,L out
+  style CLOUD fill:transparent,stroke:#8b949e,stroke-dasharray:6 4,color:#8b949e
+  style FLOOR fill:transparent,stroke:#8b949e,stroke-dasharray:6 4,color:#8b949e
+  linkStyle default stroke:#8b949e,stroke-width:2px
 ```
 
 ---
