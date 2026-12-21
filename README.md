@@ -32,11 +32,11 @@
 flowchart TB
   subgraph CLOUD["☁️  CLOUD PLATFORM"]
     direction TB
-    D["🎨 <b>Designer</b><br/>Drag & drop"]
-    S[("🗄️ <b>Data</b><br/>SQL · Excel")]
-    A["🔌 <b>REST API</b><br/>Webhooks"]
-    R["⚙️ <b>Render Engine</b><br/>ZPL · TSPL · PDF<br/>Barcodes · RFID"]
-    Q["📥 <b>Print Queue</b><br/>Retries · Cron"]
+    D["🎨 Designer<br/>Drag & drop"]
+    S[("🗄️ Data<br/>SQL · Excel")]
+    A["🔌 REST&nbsp;API<br/>Webhooks"]
+    R["⚙️ Render&nbsp;Engine<br/>ZPL · TSPL · PDF<br/>Barcodes · RFID"]
+    Q["📥 Print&nbsp;Queue<br/>Retries · Cron"]
     D --> R
     S --> R
     A --> R
@@ -45,9 +45,9 @@ flowchart TB
 
   subgraph FLOOR["🏭  SHOP FLOOR"]
     direction TB
-    C["🖥️ <b>Connector Agent</b><br/>Windows .exe"]
-    U["🖨️ <b>USB</b>"]
-    L["🖨️ <b>LAN</b><br/>TCP 9100"]
+    C["🖥️ Connector&nbsp;Agent<br/>Windows .exe"]
+    U["🖨️ USB"]
+    L["🖨️ LAN"]
     C --> U
     C --> L
   end
