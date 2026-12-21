@@ -28,19 +28,24 @@
 </p>
 
 ```mermaid
-%%{init: {"flowchart": {"curve": "basis", "nodeSpacing": 30, "rankSpacing": 40, "padding": 16}, "themeVariables": {"fontSize": "16px"}}}%%
+%%{init: {"flowchart": {"curve": "basis", "nodeSpacing": 36, "rankSpacing": 44, "padding": 14}, "themeVariables": {"fontSize": "15px"}}}%%
 flowchart TB
   subgraph CLOUD["☁️  CLOUD PLATFORM"]
     direction TB
-    I["🎨 Label&nbsp;Designer<br/>🗄️ SQL · Excel<br/>🔌 REST&nbsp;API"]
+    D["🎨 Designer<br/>Drag & drop"]
+    S[("🗄️ Data<br/>SQL · Excel")]
+    A["🔌 REST&nbsp;API<br/>Webhooks"]
     R["⚙️ Render&nbsp;Engine<br/>ZPL · TSPL · PDF<br/>Barcodes · RFID"]
     Q["📥 Print&nbsp;Queue<br/>Retries · Cron"]
-    I --> R --> Q
+    D --> R
+    S --> R
+    A --> R
+    R --> Q
   end
 
   subgraph FLOOR["🏭  SHOP FLOOR"]
     direction TB
-    C["🖥️ Connector&nbsp;Agent"]
+    C["🖥️ Connector&nbsp;Agent<br/>Windows .exe"]
     U["🖨️ USB"]
     L["🖨️ LAN"]
     C --> U
@@ -54,7 +59,7 @@ flowchart TB
   classDef queue fill:#a16207,stroke:#facc15,color:#fff,stroke-width:2px
   classDef agent fill:#be185d,stroke:#f472b6,color:#fff,stroke-width:2px
   classDef out fill:#334155,stroke:#94a3b8,color:#fff,stroke-width:2px
-  class I inp
+  class D,S,A inp
   class R core
   class Q queue
   class C agent
