@@ -15,13 +15,52 @@
 
 ---
 
-## 🧠 Currently Building
+## 🏷️ Perfect Labeller
 
-- 🧬 3D CT pipeline (Python)  
-- 📊 Facial asymmetry detection  
-- 🏗 Volumetric workflows  
-- 🤝 Academic research  
-- 🔬 CV + medical imaging
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=22C55E&center=true&vCenter=true&width=400&height=30&lines=Design+labels.;Connect+your+data.;Print+anywhere." alt="Design labels. Connect your data. Print anywhere."/>
+</p>
+
+<p align="center">
+  <a href="https://perfectlabeler.atplgroup.org" target="_blank">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Open%20Perfect%20Labeller-perfectlabeler.atplgroup.org-22c55e?style=for-the-badge" alt="Perfect Labeller"/>
+  </a>
+</p>
+
+```mermaid
+flowchart TB
+  subgraph CLOUD["☁️ Cloud Platform"]
+    D["🎨 Designer"]
+    S[("🗄️ Data<br/>SQL · Excel")]
+    A["🔌 REST API"]
+    R["⚙️ Render Engine<br/>ZPL · TSPL · PDF · RFID"]
+    Q["📥 Print Queue<br/>Retries · Cron"]
+  end
+  subgraph FLOOR["🏭 Shop Floor"]
+    C["🖥️ Connector Agent"]
+    U["🖨️ USB"]
+    L["🖨️ LAN"]
+  end
+
+  D --> R
+  S --> R
+  A --> R
+  R --> Q
+  Q ==>|WebSocket| C
+  C --> U
+  C --> L
+
+  classDef inp fill:#4c1d95,stroke:#a78bfa,color:#fff
+  classDef core fill:#14532d,stroke:#22c55e,color:#fff
+  classDef queue fill:#713f12,stroke:#eab308,color:#fff
+  classDef agent fill:#831843,stroke:#ec4899,color:#fff
+  classDef out fill:#1e293b,stroke:#94a3b8,color:#fff
+  class D,S,A inp
+  class R core
+  class Q queue
+  class C agent
+  class U,L out
+```
 
 ---
 
